@@ -43,7 +43,8 @@ An end-to-end Deep Learning application using **Long Short-Term Memory (LSTM)** 
 
 1. **Clone or navigate to the project directory**:
    ```bash
-   cd "d:\rishi project"
+   git clone https://github.com/RuthvikKarne/Air-Quality-Prediction-using-LSTM.git
+   cd Air-Quality-Prediction-using-LSTM
    ```
 
 2. **Install required packages**:
